@@ -1,0 +1,12 @@
+// 1. БЛОК PLUGINS ДОЛЖЕН ИДТИ ПЕРВЫМ
+plugins {
+    // Используйте вашу актуальную версию, например, 8.2.0
+    id 'com.android.application' version '8.2.0' apply false
+}
+
+// 2. БЛОК ALLPROJECTS УДАЛЕН, Т.К. РЕПОЗИТОРИИ ПЕРЕНЕСЕНЫ В settings.gradle
+
+// 3. ДРУГИЕ ЗАДАЧИ ИДУТ В КОНЦЕ
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
